@@ -1,0 +1,1 @@
+Déposer ici les images (WebP, largeur 1200 px) et les vidéos (MP4 courtes), puis les déclarer dans realisations.js.
