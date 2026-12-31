@@ -73,7 +73,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 // Découpe les titres en mots (à refaire après chaque changement de langue)
 function splitText(){
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  document.querySelectorAll('h1,h2,.big').forEach(el=>{
+  document.querySelectorAll('h1,h2,.big,.hero p:not([class])').forEach(el=>{
     el.replaceChildren(...el.textContent.trim().split(/ +/).flatMap((word,i)=>{
       const s=document.createElement('span');s.className='w';s.style.setProperty('--i',i);s.textContent=word;return [s,' ']}));
   });
